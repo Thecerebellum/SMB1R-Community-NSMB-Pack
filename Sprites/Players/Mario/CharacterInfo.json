@@ -1,37 +1,8 @@
 {
 	"name": "CHAR_MARIO",
 	"physics": {
-	},
-	"physics_plus": {
-		"MOVESET_COSMETIC_PARAMETERS": {
-			"Default": {
-				"CROSSOVER_ICON": "HUD/Icon.json"
-			},
-			"Small": {
-				"CROSSOVER_ICON": "HUD/SmallIcon.json"
-			},
-			"Big": {
-				"CROSSOVER_ICON": "HUD/BigIcon.json"
-			},
-			"Fire": {
-				"CROSSOVER_ICON": "HUD/FireIcon.json"
-			},
-			"Superball": {
-				"CROSSOVER_ICON": "HUD/SuperballIcon.json",
-				"DOUBLE_JUMP_SFX": "big_jump",
-				"DOUBLE_JUMP_PITCH": 1.35,
-				"SPIN_JUMP_SFX": "shell_spin",
-				"DASH_START_SFX": "power_up",
-				"DASH_START_LOOPS": true,
-				"DASH_SFX": "cannon",
-				"AIR_DASH_SFX": "cannon",
-				"POWER_SQUAT_READY_SFX": "bumper",
-				"POWER_SQUAT_READY_LOOPS": true,
-				"POWER_SQUAT_JUMP_SFX": "big_used_trampoline",
-				"GLIDE_SFX": "wind",
-				"GLIDE_LOOPS": true
-			}
+		"PHYSICS_PARAMETERS": {
+			"Default": { "CLIMB_OFFSET": 0.0 }
 		}
 	}
 }
-
